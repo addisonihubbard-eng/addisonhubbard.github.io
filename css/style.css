@@ -1,0 +1,135 @@
+/* GENERAL STYLING */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 6%;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+}
+
+
+/* HEADER AND NAVIGATION */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+}
+
+.logo {
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  color: inherit;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 13px;
+}
+
+
+/* INTRODUCTION */
+
+.intro {
+  margin: 70px 0 45px;
+}
+
+.intro h1 {
+  font-size: 36px;
+  font-weight: normal;
+}
+
+.intro p {
+  color: #777777;
+}
+
+
+/* IMAGE GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px 25px;
+}
+
+.project {
+  text-decoration: none;
+  color: inherit;
+}
+
+.project img {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  transition: opacity 0.3s;
+}
+
+.project:hover img {
+  opacity: 0.75;
+}
+
+.project h2 {
+  font-size: 16px;
+  font-weight: normal;
+  margin-top: 12px;
+}
+
+.project p {
+  font-size: 13px;
+  color: #777777;
+}
+
+
+/* ABOUT PAGE */
+
+.about-content {
+  max-width: 700px;
+  line-height: 1.7;
+}
+
+.about-content h2 {
+  font-size: 20px;
+  font-weight: normal;
+  margin-top: 35px;
+}
+
+
+/* FOOTER */
+
+footer {
+  padding: 60px 0 25px;
+  font-size: 12px;
+  color: #888888;
+}
+
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 650px) {
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .intro h1 {
+    font-size: 28px;
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
